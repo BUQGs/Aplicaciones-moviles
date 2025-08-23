@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -6,7 +6,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nata+Sans:wght@100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="firstcss.css">
+    <link rel="stylesheet" href="diseño.css">
     <title>Mi primer Documento WEB</title>
 </head>
 
@@ -15,41 +15,52 @@
         <img src = "logo.jpeg" width="100" />
         <ul>
             <li>
-                <a href="https://example.org">a</a>
+                <a href="https://example.org">Articles</a>
             </li>
             <li>
-                <a href="https://example.org">b</a>
+                <a href="https://example.org">Radio</a>
             </li>
             <li>
-                <a href="https://example.org">c</a>
+                <a href="https://example.org">Podcast</a>
             </li>
             <li>
-                <a href="https://example.org">d</a>
+                <a href="https://example.org">Beawriter</a>
+            </li>
+            <li>
+                <a href="https://example.org">Talk to us</a>
             </li>
         </ul>
-        <button>.</button>
-        <button>menu</button>
+        <div class = "botones">
+            <button>.</button>
+            <button>menu</button>        
+        </div>
     </nav>
-
-    <section>
-        <div>
+    <main>
+        <section>
             <h1>Lo mejor de la semana</h1>    
             <a href="https://example.org">todo</a>
-        </div>
-        
-    </section>
+            <div class="articulo">
+                <img src="Imagen_principal.jpeg" width="100">
+                <div class="contenido_articulo">
+                    <h2> texto</h2>
+                    <p>fecha</p>
+                </div>
+            </div>
+            
+        </section>
 
-    <aside>
-        <div>
-            <span>ADS</span>
-            <h3>Texto</h3>
-            <p>Texto </p>
-            <a href="#">mas</a>
-        </div>
+        <aside>
+            <div>
+                <span>ADS</span>
+                <h3>Texto</h3>
+                <p>Texto </p>
+                <a href="#">mas</a>
+            </div>
 
-        <div>
-            <img src="imagen1.jpeg" alt="Imagen secundaria" width="200">
-            <a href="#">Ver todo</a>
-        </div>
-    </aside>
+            <div>
+                <img src="imagen1.jpeg" width="50">
+                <a href="#">Ver todo</a>
+            </div>
+        </aside>
+    </main>
 </body>

@@ -1,0 +1,194 @@
+/* Texto */
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #111;
+}
+
+/*Formato en columnas*/
+main{
+    display: grid;
+    grid-template-columns: 2fr 1fr; /*"Separa en 3" la pagina y asigna 2 a la izq y uno a la derecha*/
+    gap: 30px;
+    padding: 30px
+}
+
+/* Parte superior */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+nav img {
+    height: 50px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #111;
+    font-weight: 600;
+}
+
+nav .botones button {
+    padding: 8px 15px;
+    border-radius: 25px;
+    border: 1px solid #111;
+    background-color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+/* SECCIÓN PRINCIPAL */
+.articulo {
+  position: relative;
+  margin-top: 20px;
+}
+
+.articulo img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.contenido_articulo {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  background: none;
+  padding: 0;
+  border-radius: 10px;
+  max-width: 80%;
+}
+
+.contenido-articulo h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.contenido-articulo p {
+  margin: 5px 0 0;
+  font-size: 0.9rem;
+}
+
+
+section div {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+section div img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+section div h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-top: 15px;
+  color: #111;
+}
+
+section div a {
+  align-self: flex-start;
+  text-decoration: none;
+  color: #0077cc;
+  font-weight: 600;
+}
+
+section div {
+    position: relative;
+}
+
+section div img {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+section div h1, section div a {
+    position: absolute;
+    left: 30px;
+    bottom: 30px;
+    color: white;
+    z-index: 2;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+section div h1 {
+    font-size: 2.5rem;
+}
+
+section div a {
+    background-color: rgba(0,0,0,0.6);
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+
+/* Columna derecha */
+aside {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+}
+
+aside > div {
+    background-color: #e0f0f8;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+aside > div img {
+    width: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+aside > div span {
+    font-size: 0.8rem;
+    color: #555;
+    font-weight: 600;
+}
+
+aside > div h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+aside > div a {
+    text-decoration: none;
+    color: #0077cc;
+    font-weight: 600;
+}
+
+
+
+
+
