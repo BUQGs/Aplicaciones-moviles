@@ -188,7 +188,41 @@ aside > div a {
     font-weight: 600;
 }
 
+/* HOVER EFECTO */
+.articulo {
+  position: relative;
+  margin-top: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
+.articulo:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.articulo img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+.articulo:hover img {
+  transform: scale(1.02);
+}
+
+
+aside > div:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+
+nav .botones button:hover {
+    background-color: #111;
+    color: #fff;
+}
 
 
 
